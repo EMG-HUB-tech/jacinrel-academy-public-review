@@ -1,26 +1,28 @@
-.homeschool-hero{position:relative;overflow:hidden;background:#0d205d;color:#fff;padding:88px 0 112px}
+.site-header,.site-footer,.cta-band{background:#123e36}
+.homeschool-hero{position:relative;overflow:hidden;background:#123e36;color:#fff;padding:88px 0 112px}
 .homeschool-hero .eyebrow{color:#f7ca70}
 .homeschool-hero-inner{width:min(1510px,92%);margin:auto;display:grid;grid-template-columns:minmax(0,.93fr) minmax(0,1.07fr);gap:5%;align-items:center;min-height:610px}
 .homeschool-hero-copy{position:relative;z-index:1;padding:25px 0}
 .homeschool-hero h1{color:#fff;font:700 clamp(3.4rem,5.8vw,6.3rem)/1.02 Arial,Helvetica,sans-serif;letter-spacing:-.06em;max-width:720px}
-.homeschool-hero .lead{color:#dce8f5;font-size:clamp(1.1rem,1.45vw,1.42rem);line-height:1.65;max-width:610px;margin:31px 0 0}
+.homeschool-hero .lead{color:#e0f0e9;font-size:clamp(1.1rem,1.45vw,1.42rem);line-height:1.65;max-width:610px;margin:31px 0 0}
 .homeschool-hero .actions{margin-top:34px}
-.homeschool-hero .btn-gold{background:#fff;border-color:#fff;color:#101f51;border-radius:50px;padding:16px 28px;font-size:1.05rem}
-.homeschool-hero .btn-gold:hover{background:#f7ca70;border-color:#f7ca70}
+.homeschool-hero .btn-gold{background:#f7ca70;border-color:#f7ca70;color:#123e36;border-radius:50px;padding:16px 28px;font-size:1.05rem}
+.homeschool-hero .btn-gold:hover{background:#ffdf9b;border-color:#ffdf9b}
 .homeschool-hero .btn-white{border-radius:50px;padding:16px 25px}
-.homeschool-hero .hero-note{color:#c5d4e7;margin:26px 0 0;font-size:.92rem}
+.homeschool-hero .hero-note{color:#d1e8dc;margin:26px 0 0;font-size:.92rem}
 .homeschool-hero-art{position:relative;min-height:570px;display:flex;align-items:center;justify-content:flex-end}
-.homeschool-hero-art>img{width:82%;height:545px;object-fit:cover;object-position:55% center;border-radius:26px;box-shadow:0 28px 65px #06143b55}
-.learning-card{position:absolute;left:0;top:50%;transform:translateY(-48%);width:min(330px,53%);background:#fff;color:#162a39;border:10px solid #0a173f;border-radius:40px;box-shadow:0 22px 50px #07153466;overflow:hidden}
+.homeschool-hero-art>img{width:82%;height:545px;object-fit:cover;object-position:55% center;border-radius:26px;box-shadow:0 28px 65px #061d1855}
+.learning-card{position:absolute;left:0;top:50%;transform:translateY(-48%);width:min(330px,53%);background:#fff;color:#16362f;border:10px solid #0b2d28;border-radius:40px;box-shadow:0 22px 50px #061d1866;overflow:hidden}
 .learning-card-head{display:flex;gap:12px;align-items:center;padding:18px 16px;background:#fff;border-bottom:1px solid #dce5e5;line-height:1.35}
-.learning-card-mark{width:36px;height:36px;flex:none;display:grid;place-items:center;background:#e8f4f2;color:#126364;border-radius:50%;font-size:1.25rem;font-weight:800}
-.learning-card-head strong{display:block;color:#121e51;font-size:.94rem}.learning-card-head span{font-size:.75rem;color:#53646f}
+.learning-card-mark{width:36px;height:36px;flex:none;display:grid;place-items:center;background:#f7e6b7;color:#123e36;border-radius:50%;font-size:1.25rem;font-weight:800}
+.learning-card-head strong{display:block;color:#123e36;font-size:.94rem}.learning-card-head span{font-size:.75rem;color:#53646f}
 .learning-card-body{background:#f3f1e9;padding:22px 15px 28px;display:grid;gap:11px}
 .learning-card-body p{margin:0;padding:14px 15px;background:#fff;border-radius:15px;font-size:.93rem;line-height:1.35;box-shadow:0 2px 2px #1527310b}
-.learning-card-body p:nth-child(2){background:#dbf4ee;margin-left:22px}
+.learning-card-body p:nth-child(2){background:#e2f1df;margin-left:22px}
 .learning-card-body p:nth-child(3){margin-right:15px}
-.learning-card-body .chat-link{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:3px;padding:12px 14px;border-radius:14px;background:#126364;color:#fff;font-size:.88rem;font-weight:800;text-decoration:none;line-height:1.3}
-.learning-card-body .chat-link:hover{background:#0b5051}.learning-card-body .chat-link:focus-visible{outline:3px solid #f7ca70;outline-offset:2px}
+.learning-card-body .chat-link{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:3px;padding:12px 14px;border-radius:14px;background:#176a50;color:#fff;font-size:.88rem;font-weight:800;text-decoration:none;line-height:1.3}
+.learning-card-body .chat-link:hover{background:#0c503c}.learning-card-body .chat-link:focus-visible{outline:3px solid #f7ca70;outline-offset:2px}
+.homeschool-hero~.section h2,.homeschool-hero~.section h3{color:#123e36}
 .learning-card-bottom{height:12px;background:#fff}
 .homeschool-wave{position:absolute;bottom:-1px;left:0;width:100%;height:52px;fill:#f7ca70}
 @media(max-width:1050px){.homeschool-hero-inner{gap:2%}.homeschool-hero-art>img{width:85%}.learning-card{width:min(300px,58%)}}
